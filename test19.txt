@@ -1,0 +1,3 @@
+$ touch test00.txt
+$ echo "I am learning git. " > test00.txt
+$ cat test00.txt
